@@ -1,51 +1,49 @@
-Task Management Application
+ # Task Management Application
 
 
 This is a simple Task Management web application built using Laravel with Blade and Bootstrap.
 I developed this project as part of a technical assignment to showcase my understanding of Laravel fundamentals, authentication, CRUD functionality, and clean application structure.
 The focus of this project was to build a reliable, easy-to-understand solution while following Laravel best practices and avoiding unnecessary complexity.
 
-Core Features-
+## Core Features
 
 User authentication (Register, Login, Logout)
 Only authenticated users can manage tasks
 
-Task management:
+### Task Management
             Create a new task
             View a paginated list of own tasks
             Edit and update a task
             Delete a task
 
-Task fields:
+### Task Fields
 
-  Title (required)
-  Description
-  Status (Pending / In Progress / Completed)
-  Due date 
-  
- - Validation errors displayed in the UI
- - Success messages shown after create, update, and delete actions
+- Title (required)
+- Description
+- Status (Pending / In Progress / Completed)
+- Due date
 
-Bonus Features:-
+- Validation errors displayed in the UI
+- Success messages shown after create, update, and delete actions
 
-    Filter tasks by status using a dropdown
-    
-    Color-coded status badges for better visibility
-    
-    Responsive UI using Bootstrap
+## Bonus Features
 
-Tech Stack:-
+- Filter tasks by status using a dropdown
+- Color-coded status badges for better visibility
+- Responsive UI built using Bootstrap
 
-        - Backend: Laravel
-        - Frontend: Blade templates + Bootstrap
-        - Database: SQLite
-        - Authentication: Laravel Breeze
+## Tech Stack
 
-Setup Instructions
+- Backend: Laravel
+- Frontend: Blade Templates + Bootstrap
+- Database: SQLite
+- Authentication: Laravel Breeze
+
+## Setup Instructions
 
 Follow the steps below to run the project locally:-
 
-Clone the repository
+### Clone the repository
 
       -  git clone https://github.com/ARJUNK7107/task-manager-laravel.git
       -  cd task-manager-laravel
@@ -82,7 +80,7 @@ Generate application key
  Serve the application
    
      php artisan serve
-     Update the .env file with your database credentials.
+     
 
  Design Decisions
 
