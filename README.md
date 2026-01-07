@@ -60,7 +60,21 @@ Clone the repository
  Environment setup
  
             cp .env.example .env
+
+Configure database
+
+   This project uses SQLite for simplicity.
+Create a database file:
+
+            touch database/database.sqlite
+
+Then update the .env file:
+
+            DB_CONNECTION=sqlite
+Generate application key
+
             php artisan key:generate
+            
  Run migrations
  
         php artisan migrate
