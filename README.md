@@ -82,22 +82,22 @@ Generate application key
      php artisan serve
      
 
- Design Decisions
+ ## Design Decisions
 
-Each task is linked to a user using Eloquent relationships so that tasks belong to the logged-in user.
+- Each task is linked to a user using Eloquent relationships so that tasks belong to the logged-in user.
 
-All task operations (view, edit, update, delete) are restricted to the authenticated user to avoid unauthorized access.
+- All task operations (view, edit, update, delete) are restricted to the authenticated user to avoid unauthorized access.
 
-Laravel’s built-in validation was used in controllers to keep the logic simple and readable.
+- Laravel’s built-in validation was used in controllers to keep the logic simple and readable.
 
-Bootstrap was chosen for the UI to quickly build a clean and responsive interface without spending too much time on custom styling.
+- Bootstrap was chosen for the UI to quickly build a clean and responsive interface without spending too much time on custom styling.
 
-Filtering and searching were handled using normal form submissions instead of AJAX to keep the implementation simple and stable.
-
-
+- Filtering and searching were handled using normal form submissions instead of AJAX to keep the implementation simple and stable.
 
 
- Versions Used:-
+
+
+ ### Versions Used:-
  
         - Laravel: 12.x
         - SQLite: Default Laravel SQLite driver
